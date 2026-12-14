@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Panel global hotkeys",
+    "description": "Press Enter to confirm and Esc to cancel even when focus is outside the panel: approvals, questions and plan reviews."
+  }
+}
